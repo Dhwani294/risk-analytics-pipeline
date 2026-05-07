@@ -1,0 +1,1 @@
+SELECT Contract, SUM(MonthlyCharges) FROM analytics.churn_features GROUP BY Contract;

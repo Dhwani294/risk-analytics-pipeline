@@ -1,0 +1,1 @@
+SELECT tenure_group, COUNT(*) FROM analytics.churn_features GROUP BY tenure_group;

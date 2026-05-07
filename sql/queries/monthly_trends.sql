@@ -1,0 +1,1 @@
+SELECT tenure_group, AVG(churn_risk_score) FROM analytics.churn_features GROUP BY tenure_group;
